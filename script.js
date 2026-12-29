@@ -119,7 +119,7 @@ const random = (min,max) => Math.random() * (max-min) + min;
 const copy = {
  en: {
  heading:'A little reminder <em>for you, Kateryna.</em>', welcome:'Welcome, Kateryna. I hope this makes you smile today.',
- music:'Music',musicOn:'Music on',night:'Night',day:'Day',pause:'Pause',resume:'Resume',letter:'A secret letter',daily:'Daily note',surprise:'Surprise me',signature:'Made with a little extra love by Gustavo ♡',
+ music:'Music',musicOn:'Music on',night:'Night',day:'Day',pause:'Pause',resume:'Resume',letter:'A secret letter',daily:'Daily note',surprise:'Surprise me',signature:'Made by Gustavo',
  volume:'Music volume',hugCaption:'Tap for a hug ♡',hug:'A little virtual hug for you, Kateryna! ♡',hugLabel:'Receive a virtual hug from the teddy bear',close:'Close',done:'Lovely ♡',floating:'Floating compliments',
  letterTitle:'Dear Kateryna,',letterBody:["Sometimes, life gets busy and we forget how wonderful we truly are.","I made this little corner of the world just for you, to remind you how beautiful, intelligent, kind, and special you are.","Whenever you’re having a difficult day or simply need a reason to smile, you can always come back here.","Never forget how amazing you are. ♡"],
  dailyTitle:'A little note for today',surpriseTitle:'A little surprise for you',special:'A golden little reminder',audioError:'Music could not start. Tap the music button again.',
