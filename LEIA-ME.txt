@@ -1,0 +1,23 @@
+A Little Reminder for You, Kateryna
+====================================
+
+Esta é a versão completa do site, sem a galeria de fotos.
+
+COMO ABRIR
+1. Extraia todos os arquivos do ZIP.
+2. Abra index.html no navegador.
+3. Para hospedar em um servidor, envie todo o conteúdo da pasta
+   kateryna para a pasta pública do servidor, mantendo a estrutura.
+
+ARQUIVOS
+index.html                  Estrutura e conteúdo da página.
+style.css                   Design, degradês, animações e responsividade.
+script.js                   100 elogios em inglês, interações e controles.
+ukrainian.js                100 traduções em ucraniano na mesma ordem.
+assets/little-reminder.mp3  Trilha instrumental original.
+
+O site é estático e não precisa de Node.js, banco de dados ou dependências.
+Os elogios começam automaticamente; a música toca quando a visitante
+pressiona Music. Para alterar a mensagem secreta, procure letterBody
+no script.js. Para editar os elogios, altere messages em script.js e
+as traduções correspondentes em ukrainian.js na mesma ordem.

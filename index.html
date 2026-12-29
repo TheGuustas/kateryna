@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0f3">
+  <meta name="description" content="A tiny corner of the world filled with kind words, just for Kateryna.">
+  <title>A Little Reminder for You, Kateryna</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="ukrainian.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <i>♡</i><i>✦</i><i>♡</i><i>✧</i><i>♡</i><i>✦</i><i>✿</i><i>♡</i><i>✧</i><i>✿</i>
+  </div>
+  <div id="petals" aria-hidden="true"></div>
+  <div id="heart-layer" aria-hidden="true"></div>
+  <audio id="music" src="assets/little-reminder.mp3" preload="none" loop></audio>
+  <main>
+    <div class="toolbar" aria-label="Preferences">
+      <div class="music-controls">
+        <button id="music-toggle" class="pill" aria-pressed="false"><span aria-hidden="true">♫</span> <span id="music-label">Music</span></button>
+        <input id="volume" type="range" min="0" max="1" step="0.05" value="0.35" aria-label="Music volume">
+      </div>
+      <button id="theme" class="pill" aria-pressed="false"><span id="theme-icon" aria-hidden="true">☾</span> <span id="theme-label">Night</span></button>
+      <div class="language" aria-label="Language">
+        <button class="lang active" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+        <button class="lang" data-lang="uk" aria-pressed="false" aria-label="Українська">UA</button>
+      </div>
+    </div>
+    <header class="intro">
+      <button id="hug-bear" class="bear-button" aria-label="Receive a virtual hug from the teddy bear">
+        <span class="bear" aria-hidden="true">
+          <span class="ear left"></span><span class="ear right"></span>
+          <span class="face"><span class="eyes"></span><span class="cheeks"></span><span class="muzzle"></span></span>
+          <span class="hug">♥</span><span class="paw left"></span><span class="paw right"></span>
+          <span class="shine">✦</span><span class="spark">✧</span>
+        </span>
+        <span id="hug-caption">Tap for a hug ♡</span>
+      </button>
+      <h1 id="heading">A little reminder <em>for you, Kateryna.</em></h1>
+      <p id="welcome">Welcome, Kateryna. I hope this makes you smile today.</p>
+    </header>
+    <section id="message-sky" class="message-sky" aria-label="Floating compliments"></section>
+    <footer>
+      <nav class="gift-actions" aria-label="Little surprises">
+        <button class="gift-button" id="letter"><span aria-hidden="true">✉</span><span id="letter-label">A secret letter</span></button>
+        <button class="gift-button" id="daily"><span aria-hidden="true">☀</span><span id="daily-label">Daily note</span></button>
+        <button class="gift-button primary" id="surprise"><span aria-hidden="true">✧</span><span id="surprise-label">Surprise me</span></button>
+        <button class="gift-button" id="pause"><span class="pause-icon" aria-hidden="true"></span><span id="pause-label">Pause</span></button>
+      </nav>
+      <span id="signature">Made with a little extra love by Gustavo ♡</span>
+    </footer>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="gift-dialog" aria-labelledby="gift-title">
+    <button id="close-dialog" class="close-dialog" aria-label="Close">×</button>
+    <div id="gift-icon" aria-hidden="true">♡</div>
+    <h2 id="gift-title"></h2>
+    <div id="gift-content"></div>
+    <button id="done-dialog" class="gift-button primary">Lovely ♡</button>
+  </dialog>
+</body>
+</html>
